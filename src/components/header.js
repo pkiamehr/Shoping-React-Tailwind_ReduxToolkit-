@@ -17,7 +17,7 @@ const Header = () => {
         dispatch(toggleStatusTab());
     }
   return (
-    <header className='fixed top-0 left-0 flex justify-between items-center mb-5'>
+    <header className=' flex justify-between items-center mb-5'>
         <Link to="/" className='text-xl font-semibold'>Home.</Link>
         <div className='w-10 h-10 bg-gray-100 rounded-full
         flex justify-center items-center relative cursor-pointer' onClick={handleOpenTabCart}>
